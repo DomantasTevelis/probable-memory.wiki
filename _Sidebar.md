@@ -1,4 +1,4 @@
 * [Home page](Home)
-* Qucik Starts
+* Quick Starts
  * [Getting started](Getting-started)
  * [Samples](Samples)
